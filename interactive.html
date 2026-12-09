@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Broke-O-Meter | Broke Blokes</title>
+    <meta name="description" content="Estimate how long your allowance will last.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.png">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap nav-bar">
+            <button class="menu-btn">☰</button>
+            <a class="brand" href="index.html">
+                <img src="images/favicon.png" alt="Broke Blokes logo">
+                Broke Blokes
+            </a>
+            <nav>
+                <ul class="nav-list" id="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a class="active" href="interactive.html">Broke-O-Meter</a></li>
+                    <li><a href="explore.html">Stay Un-Broke</a></li>
+                    <li><a href="details.html">Get Paid</a></li>
+                    <li><a href="literacy.html">Money Jargon</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Broke-O-Meter</h1>
+                <p class="lead">
+                    Tell us what you have and what you spend. We show whether you make it to your next allowance.
+                </p>
+                <img class="topic-image" src="images/budget1.png" alt="Budget chart and coins">
+            </div>
+        </section>
+
+        <section class="section no-top">
+            <div class="wrap grid grid-2">
+                <div class="card">
+                    <h2>Your numbers</h2>
+
+                    <div class="field">
+                        <label for="currency">Currency</label>
+                        <select id="currency">
+                            <option value="Rs">Rs</option>
+                            <option value="$">$</option>
+                            <option value="£">£</option>
+                            <option value="€">€</option>
+                        </select>
+                    </div>
+
+                    <div class="row-2">
+                        <div class="field">
+                            <label for="money">Money you have now</label>
+                            <input id="money" type="number" min="0" step="1" value="15000">
+                        </div>
+                        <div class="field">
+                            <label for="days">Days until next allowance</label>
+                            <input id="days" type="number" min="1" max="365" step="1" value="30">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="daily">Daily spending: <output id="dailyOut" for="daily"></output></label>
+                        <input id="daily" type="range" min="0" max="2000" step="50" value="700">
+                        <p class="hint">Add up food, transport and everything else you spend in a normal day.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Your result</h2>
+                    <div class="meter">
+                        <div class="meter-fill" id="meterFill"></div>
+                    </div>
+                    <div class="mt-24" id="result"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>
+                Broke Blokes | 2026 | <strong>Project by Hammair &amp; Ali Zuberi</strong> | Introduction to ICT |
+                <a href="contact.html">Contact us</a>
+            </p>
+            <p>General education only, not professional financial advice.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

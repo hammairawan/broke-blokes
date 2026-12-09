@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Money Jargon | Broke Blokes</title>
+    <meta name="description" content="Search plain-language financial definitions.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.png">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap nav-bar">
+            <button class="menu-btn">☰</button>
+            <a class="brand" href="index.html">
+                <img src="images/favicon.png" alt="Broke Blokes logo">
+                Broke Blokes
+            </a>
+            <nav>
+                <ul class="nav-list" id="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="interactive.html">Broke-O-Meter</a></li>
+                    <li><a href="explore.html">Stay Un-Broke</a></li>
+                    <li><a href="details.html">Get Paid</a></li>
+                    <li><a class="active" href="literacy.html">Money Jargon</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Money Jargon</h1>
+                <p class="lead">Money words explained in plain language. Search a term or filter by topic.</p>
+                <img class="topic-image" src="images/literacy.png" alt="Open book with money symbol">
+            </div>
+        </section>
+
+        <section class="section no-top">
+            <div class="wrap">
+                <div class="row-2 mb-16">
+                    <div class="field">
+                        <label for="search">Search</label>
+                        <input id="search" type="search" placeholder='Try "interest" or "budget"'>
+                    </div>
+                    <div class="field">
+                        <label for="category">Topic</label>
+                        <select id="category">
+                            <option value="all">All topics</option>
+                            <option value="Basics">Basics</option>
+                            <option value="Saving">Saving</option>
+                            <option value="Borrowing">Borrowing</option>
+                            <option value="Earning">Earning</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="muted small" id="count"></p>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Term</th>
+                                <th>Topic</th>
+                                <th>What it means</th>
+                            </tr>
+                        </thead>
+                        <tbody id="glossBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>
+                Broke Blokes | 2026 | <strong>Project by Hammair &amp; Ali Zuberi</strong> | Introduction to ICT |
+                <a href="contact.html">Contact us</a>
+            </p>
+            <p>General education only, not professional financial advice.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
